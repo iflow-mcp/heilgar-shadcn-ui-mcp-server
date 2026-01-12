@@ -1,5 +1,5 @@
 {
-  "name": "@heilgar/shadcn-ui-mcp-server",
+  "name": "@iflow-mcp/heilgar_shadcn-ui-mcp-server",
   "version": "1.0.6",
   "description": "MCP server for shadcn/ui component references",
   "type": "module",
